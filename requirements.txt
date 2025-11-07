@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]     # The server that runs our app
+google-generativeai   # For Gemini Flash
+chromadb              # Our vector database
+pypdf                 # To read and process PDF files
+python-dotenv         # To manage our API keys
+chat
+python-multipart
